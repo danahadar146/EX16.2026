@@ -16,7 +16,7 @@ import androidx.core.view.WindowCompat;
 import androidx.core.view.WindowInsetsCompat;
 /**
  * MainActivity - מחשבון פשוט המופעל באמצעות תפריט הקשר (ContextMenu).
- * לחיצה ארוכה על שדה התוצאה (tVres) פותחת תפריט עם פעולות חשבון בסיסיות.
+ * לחיצה ארוכה על שדה התוצאה (tv) פותחת תפריט עם פעולות חשבון בסיסיות.
  */
 
 public class MainActivity extends AppCompatActivity implements View.OnCreateContextMenuListener {
@@ -100,7 +100,7 @@ public class MainActivity extends AppCompatActivity implements View.OnCreateCont
 
 
                 if (!isValidDouble(str1) || !isValidDouble(str2)) {
-                    tv.setText("not valid!");
+                    tv.setText("not valid");
                     return true;
                 }
 
