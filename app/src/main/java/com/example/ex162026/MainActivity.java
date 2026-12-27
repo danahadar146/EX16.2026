@@ -2,6 +2,13 @@
 
 package com.example.ex162026;
 
+/**
+ * @author      Dana Hadar dh2184@bs.amalnet.k12.il
+ * @version     1.0
+ * @since       27/12/2026
+ * MainActivity - A simple calculator operated using a ContextMenu.
+ * A long press on the result field (tv) opens a menu with basic arithmetic operations.
+ */
 import android.os.Bundle;
 import android.view.ContextMenu;
 import android.view.MenuItem;
@@ -15,8 +22,8 @@ import androidx.core.view.ViewCompat;
 import androidx.core.view.WindowCompat;
 import androidx.core.view.WindowInsetsCompat;
 /**
- * MainActivity - מחשבון פשוט המופעל באמצעות תפריט הקשר (ContextMenu).
- * לחיצה ארוכה על שדה התוצאה (tv) פותחת תפריט עם פעולות חשבון בסיסיות.
+ * MainActivity - A simple calculator operated using a ContextMenu.
+ * A long press on the result field (tv) opens a menu with basic arithmetic operations.
  */
 
 public class MainActivity extends AppCompatActivity implements View.OnCreateContextMenuListener {
@@ -40,10 +47,10 @@ public class MainActivity extends AppCompatActivity implements View.OnCreateCont
 
         }
     /**
-     * בדיקת תקינות מחרוזת המייצגת מספר עשרוני (double).
+     * Validates whether a string represents a valid decimal number (double).
      *
-     * @param str המחרוזת לבדיקה
-     * @return true אם המחרוזת היא מספר תקין, אחרת false
+     * @param str The string to validate.
+     * @return true if the string is a valid number, otherwise false.
      */
         public boolean isValidDouble(String str) {
             if (str.isEmpty() || str.equals("-") || str.equals(".") || str.equals("-.")) {
@@ -72,11 +79,11 @@ public class MainActivity extends AppCompatActivity implements View.OnCreateCont
         }
 
     /**
-     * יצירת תפריט ההקשר (ContextMenu) עם כותרת וארבע פעולות החשבון.
+     * Creates the ContextMenu with a header title and the four arithmetic operations.
      *
-     * @param menu     התפריט שבו נוספים הסעיפים
-     * @param v        הרכיב שעליו בוצעה הלחיצה הארוכה
-     * @param menuInfo מידע נוסף על התפריט
+     * @param menu     The context menu to which items are added.
+     * @param v        The view for which the context menu is being built.
+     * @param menuInfo Extra information about the menu item for which the context menu should be shown.
      */
     @Override
             public void onCreateContextMenu(ContextMenu menu, View v, ContextMenu.ContextMenuInfo menuInfo) {
@@ -88,10 +95,10 @@ public class MainActivity extends AppCompatActivity implements View.OnCreateCont
             }
 
     /**
-     * תגובה לבחירת פעולה מתוך תפריט ההקשר.
+     * Handles the selection of an operation from the context menu.
      *
-     * @param item שורת התפריט שנבחרה על ידי המשתמש
-     * @return true אם הבחירה טופלה בהצלחה
+     * @param item The menu item selected by the user.
+     * @return true if the selection was handled successfully.
      */
             @Override
             public boolean onContextItemSelected(MenuItem item) {
